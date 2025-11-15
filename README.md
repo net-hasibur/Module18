@@ -1,0 +1,1 @@
+Image path: Use command: php artisan storage:link
